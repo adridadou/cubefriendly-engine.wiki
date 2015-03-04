@@ -1,0 +1,2 @@
+Welcome to the cubefriendly-engine wiki!
+Here will be explained how everything works. Because this project's API is fairly small, the Wiki will be more focused on the concepts behind the format and the engine
